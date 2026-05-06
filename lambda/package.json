@@ -1,0 +1,11 @@
+{
+  "name": "serverless-file-storage-lambda",
+  "version": "1.0.0",
+  "description": "AWS Lambda backend for Serverless File Storage App",
+  "type": "module",
+  "main": "index.mjs",
+  "dependencies": {
+    "@aws-sdk/client-s3": "latest",
+    "@aws-sdk/s3-request-presigner": "latest"
+  }
+}
